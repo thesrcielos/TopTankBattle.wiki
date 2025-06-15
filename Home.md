@@ -6,7 +6,7 @@ Diego Armando Macia Diaz
 
 # Resumen
 
-TankBattle Arena es una aplicación web de colaboración en tiempo real orientada al entretenimiento, en la que dos equipos de jugadores compiten controlando tanques en un entorno 2D. El objetivo principal es defender la fortaliza de su equipo y destruir la fortaleza del equipo contrario. El sistema permite a los jugadores interactuar simultáneamente dentro de una misma partida, tomando decisiones en tiempo real, y coordinando estrategias de defensa y ataque.
+TankBattle Arena es una aplicación web de colaboración en tiempo real orientada al entretenimiento, en la que dos equipos de jugadores compiten controlando tanques en un entorno 2D. El objetivo principal es defender la fortaleza de su equipo y destruir la fortaleza del equipo contrario. El sistema permite a los jugadores interactuar simultáneamente dentro de una misma partida, tomando decisiones en tiempo real, y coordinando estrategias de defensa y ataque.
 
 # Descripción
 
