@@ -69,7 +69,7 @@ El proyecto busca ofrecer una plataforma 100% basada en la web, accesible desde 
 
 - Los movimientos deben reflejarse instantáneamente en los demás clientes.
 - Cada jugador debe poder disparar y recibir daño.
-- Si se destruye tu fortaliza, se declara ganador al equipo enemigo.
+- Si se destruye tu fortaleza, se declara ganador al equipo enemigo.
 
 ---
 
