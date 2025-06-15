@@ -40,7 +40,7 @@ El proyecto busca ofrecer una plataforma 100% basada en la web, accesible desde 
 **Criterios de Aceptación**
 
 - El correo debe ser único.
-- La contraseña debe tener al menos 6 caracteres.
+- La contraseña debe tener al menos 8 caracteres.
 - Se debe recibir una respuesta de éxito o error al registrarse.
 
 ---
@@ -69,7 +69,7 @@ El proyecto busca ofrecer una plataforma 100% basada en la web, accesible desde 
 
 - Los movimientos deben reflejarse instantáneamente en los demás clientes.
 - Cada jugador debe poder disparar y recibir daño.
-- Si se destruye el cristal enemigo, se declara ganador al equipo contrario.
+- Si se destruye tu fortaliza, se declara ganador al equipo enemigo.
 
 ---
 
