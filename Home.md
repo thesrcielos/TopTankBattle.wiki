@@ -23,7 +23,7 @@ El proyecto busca ofrecer una plataforma 100% basada en la web, accesible desde 
 - **Frontend:** React + TypeScript + Phaser para la lógica del juego 2D.
 - **Backend:** Go con Echo, implementando API REST  y WebSockets para comunicación en tiempo real.
 - **Persistencia:** PostgreSQL para usuarios y estadísticas; Redis para estado de partidas activas.
-- **Despliegue:** Azure (App Services + PostgreSQL + Redis).
+- **Despliegue:** AWS.
 
 ## Diagrama de Arquitectura
 
