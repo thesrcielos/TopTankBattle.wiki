@@ -31,7 +31,7 @@ El proyecto busca ofrecer una plataforma 100% basada en la web, accesible desde 
 
 # Historias de Usuario
 
-## Historia 1: Registro de usuario
+## US-01: Registro de usuario
 
 **Como** nuevo jugador,  
 **Quiero** registrarme con un correo y contraseña,  
@@ -45,7 +45,7 @@ El proyecto busca ofrecer una plataforma 100% basada en la web, accesible desde 
 
 ---
 
-## Historia 2: Ingreso al lobby
+## US-02: Ingreso al lobby
 
 **Como** jugador autenticado,  
 **Quiero** ver una lista de partidas disponibles,  
@@ -58,46 +58,56 @@ El proyecto busca ofrecer una plataforma 100% basada en la web, accesible desde 
 - Debe haber botón para crear nueva partida o unirse.
 - La partida permite al menos 2 equipos.
 - Existe un lobby donde los jugadores pueden esperar a que la partida empiece.
+
 ---
 
-## Historia 3: Movimiento del Tanque
+## US-03: Movimiento del Tanque
 
-**Como** jugador,
-**Quiero** mover mi tanque en las cuatro direcciones (arriba, abajo, izquierda, derecha) usando las teclas WASD o las flechas del teclado,
-**Para poder** navegar por el mapa y esquivar ataques enemigos.
+**Como** jugador,  
+**Quiero** mover mi tanque en las cuatro direcciones (arriba, abajo, izquierda, derecha) usando las teclas WASD o las flechas del teclado,  
+**Para** poder navegar por el mapa y esquivar ataques enemigos.
 
-Criterios de Aceptación:
+**Criterios de Aceptación**
 
 - El tanque responde a las teclas de manera fluida.
 - No puede atravesar obstáculos ni salirse del mapa.
 - La velocidad de movimiento es consistente.
 - Los movimientos deben reflejarse instantáneamente en los demás clientes.
+
 ---
 
-## Histoira 4: Disparar Proyectiles
+## US-04: Disparar Proyectiles
 
-**Como** jugador,
-**Quiero** disparar proyectiles con un clic del mouse o la barra espaciadora,
-**Para poder** atacar a los enemigos y destruir su base.
+**Como** jugador,  
+**Quiero** disparar proyectiles con un clic del mouse o la barra espaciadora,  
+**Para** poder atacar a los enemigos y destruir su base.
 
-Criterios de Aceptación:
+**Criterios de Aceptación**
 
-- El disparo se ejecuta al presionar el botón asignado.
-- El proyectil sigue una trayectoria recta hasta chocar con un objeto.
-- El daño se aplica correctamente a tanques y estructuras enemigas.
+- El disparo puede realizarse presionando barra espaciadora o haciendo clic con el mouse.
+- Los proyectiles viajan en línea recta en la dirección del tanque si son disparados con la barra espaciadora.
+- Los proyectiles viajan en línea recta en la dirección del mouse si son disparados con un clic del mouse.
+- Un proyectil colisiona con obstáculos, tanques o estructuras y desaparece.
+- Se aplica 20 de daño por impacto a tanques enemigos.
+- Se debe reflejar la animación de impacto tanto local como remotamente.
 
-## Historia 5: Sistema de Salud y Daño
+---
 
-**Como** jugador,
-**Quiero** que mi tanque tenga una barra de salud que disminuya al recibir impactos,
+## US-05: Sistema de Salud y Daño
+
+**Como** jugador,  
+**Quiero** que mi tanque tenga una barra de salud que disminuya al recibir impactos,  
 **Para** saber cuándo debo retirarme o buscar reparación.
 
-Criterios de Aceptación:
+**Criterios de Aceptación**
+
 - Cada tanque tiene 100 puntos de salud iniciales.
 - Los proyectiles enemigos reducen en 20 la salud.
 - Si la salud llega a 0, el tanque es destruido y reaparece después de 15 segundos.
 
-## Historia 6: Consultar estadísticas
+---
+
+## US-06: Consultar estadísticas
 
 **Como** jugador registrado,  
 **Quiero** ver mi cantidad de victorias y derrotas,  
@@ -111,7 +121,7 @@ Criterios de Aceptación:
 
 ---
 
-## Historia 7: Chat en tiempo real durante la partida
+## US-07: Chat en tiempo real durante la partida
 
 **Como** jugador activo en una partida,  
 **Quiero** poder enviar y recibir mensajes en un chat,  
@@ -124,8 +134,10 @@ Criterios de Aceptación:
 - El chat debe tener soporte para mensajes de texto y nombre del remitente.
 - El historial de chat solo se mantiene durante la duración de la partida.
 - El input de texto debe bloquearse si el jugador ha sido desconectado.
+
 ---
-## Historia 8: Crear una nueva partida
+
+## US-08: Crear una nueva partida
 
 **Como** jugador autenticado,  
 **Quiero** poder crear una nueva partida,  
@@ -139,7 +151,7 @@ Criterios de Aceptación:
 
 ---
 
-## Historia 9: Finalizar la partida
+## US-09: Finalizar la partida
 
 **Como** sistema,  
 **Quiero** finalizar automáticamente una partida cuando se destruye una fortaleza,  
