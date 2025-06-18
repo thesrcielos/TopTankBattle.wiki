@@ -53,27 +53,51 @@ El proyecto busca ofrecer una plataforma 100% basada en la web, accesible desde 
 
 **Criterios de Aceptación**
 
-- El lobby debe actualizarse en tiempo real (WebSocket).
+- El lobby debe actualizarse en tiempo real.
 - Las partidas deben tener información básica: nombre, jugadores, estado.
 - Debe haber botón para crear nueva partida o unirse.
-
+- La partida permite al menos 2 equipos.
+- Existe un lobby donde los jugadores pueden esperar a que la partida empiece.
 ---
 
-## Historia 3: Participar en una partida
+## Historia 3: Movimiento del Tanque
 
-**Como** jugador en una partida,  
-**Quiero** controlar mi tanque en tiempo real,  
-**Para que** pueda colaborar con mi equipo y derrotar al enemigo.
+**Como** jugador,
+**Quiero** mover mi tanque en las cuatro direcciones (arriba, abajo, izquierda, derecha) usando las teclas WASD o las flechas del teclado,
+**Para poder** navegar por el mapa y esquivar ataques enemigos.
 
-**Criterios de Aceptación**
+Criterios de Aceptación:
 
+- El tanque responde a las teclas de manera fluida.
+- No puede atravesar obstáculos ni salirse del mapa.
+- La velocidad de movimiento es consistente.
 - Los movimientos deben reflejarse instantáneamente en los demás clientes.
-- Cada jugador debe poder disparar y recibir daño.
-- Si se destruye tu fortaleza, se declara ganador al equipo enemigo.
-
 ---
 
-## Historia 4: Consultar estadísticas
+## Histoira 4: Disparar Proyectiles
+
+**Como** jugador,
+**Quiero** disparar proyectiles con un clic del mouse o la barra espaciadora,
+**Para poder** atacar a los enemigos y destruir su base.
+
+Criterios de Aceptación:
+
+- El disparo se ejecuta al presionar el botón asignado.
+- El proyectil sigue una trayectoria recta hasta chocar con un objeto.
+- El daño se aplica correctamente a tanques y estructuras enemigas.
+
+## Historia 5: Sistema de Salud y Daño
+
+**Como** jugador,
+**Quiero** que mi tanque tenga una barra de salud que disminuya al recibir impactos,
+**Para** saber cuándo debo retirarme o buscar reparación.
+
+Criterios de Aceptación:
+- Cada tanque tiene 100 puntos de salud iniciales.
+- Los proyectiles enemigos reducen en 20 la salud.
+- Si la salud llega a 0, el tanque es destruido y reaparece después de 15 segundos.
+
+## Historia 6: Consultar estadísticas
 
 **Como** jugador registrado,  
 **Quiero** ver mi cantidad de victorias y derrotas,  
@@ -87,7 +111,7 @@ El proyecto busca ofrecer una plataforma 100% basada en la web, accesible desde 
 
 ---
 
-## Historia 5: Chat en tiempo real durante la partida
+## Historia 7: Chat en tiempo real durante la partida
 
 **Como** jugador activo en una partida,  
 **Quiero** poder enviar y recibir mensajes en un chat,  
@@ -100,10 +124,32 @@ El proyecto busca ofrecer una plataforma 100% basada en la web, accesible desde 
 - El chat debe tener soporte para mensajes de texto y nombre del remitente.
 - El historial de chat solo se mantiene durante la duración de la partida.
 - El input de texto debe bloquearse si el jugador ha sido desconectado.
+---
+## Historia 8: Crear una nueva partida
 
+**Como** jugador autenticado,  
+**Quiero** poder crear una nueva partida,  
+**Para que** mis amigos y otros jugadores puedan unirse y jugar conmigo.
 
-# Planeación del Proyecto
+**Criterios de Aceptación**
 
-- El repositorio se alojará en GitHub, con wiki para documentación.
-- El desarrollo se organizará por Sprints bajo metodología Scrum.
-- Azure DevOps se usará para la gestión de tareas, tableros y CI/CD.
+- El jugador puede asignar un nombre a la partida.
+- La partida aparece inmediatamente en el lobby.
+- El jugador que crea la partida es asignado automáticamente a un equipo.
+
+---
+
+## Historia 9: Finalizar la partida
+
+**Como** sistema,  
+**Quiero** finalizar automáticamente una partida cuando se destruye una fortaleza,  
+**Para que** los jugadores puedan ver el resultado y regresar al lobby.
+
+**Criterios de Aceptación**
+
+- La destrucción de la fortaleza enemiga finaliza la partida.
+- Se notifica a todos los jugadores el equipo ganador.
+- Se redirecciona al lobby después de unos segundos.
+- Se actualizan las estadísticas individuales.
+
+---
