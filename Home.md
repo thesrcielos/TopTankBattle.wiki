@@ -27,7 +27,7 @@ El proyecto busca ofrecer una plataforma 100% basada en la web, accesible desde 
 
 ## Diagrama de Arquitectura
 
-
+![Diagrama de arquitectura](https://drive.google.com/file/d/1OCp9E2XNyTHs1lZMhWf2qnc6jC49CgVE/view?usp=drive_link)
 
 # Historias de Usuario
 
