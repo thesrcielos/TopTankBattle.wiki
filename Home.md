@@ -120,7 +120,7 @@ El proyecto busca ofrecer una plataforma 100% basada en la web, accesible desde 
 
 ---
 
-## US-08: Crear una nueva partida
+## US-07: Crear una nueva partida
 
 **Como** jugador autenticado,  
 **Quiero** poder crear una nueva partida,  
@@ -134,7 +134,7 @@ El proyecto busca ofrecer una plataforma 100% basada en la web, accesible desde 
 
 ---
 
-## US-09: Finalizar la partida
+## US-08: Finalizar la partida
 
 **Como** sistema,  
 **Quiero** finalizar automáticamente una partida cuando se destruye una fortaleza,  
