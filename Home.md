@@ -53,10 +53,9 @@ El proyecto busca ofrecer una plataforma 100% basada en la web, accesible desde 
 
 **Criterios de Aceptación**
 
-- El lobby debe actualizarse en tiempo real.
 - Las partidas deben tener información básica: nombre, jugadores, estado.
 - Debe haber botón para crear nueva partida o unirse.
-- La partida permite al menos 2 equipos.
+- La partida permite al menos 2 equipos, cada equipo tiene 1, 2 o 3 miembros.
 - Existe un lobby donde los jugadores pueden esperar a que la partida empiece.
 
 ---
@@ -89,7 +88,7 @@ El proyecto busca ofrecer una plataforma 100% basada en la web, accesible desde 
 - Los proyectiles viajan en línea recta en la dirección del mouse si son disparados con un clic del mouse.
 - Un proyectil colisiona con obstáculos, tanques o estructuras y desaparece.
 - Se aplica 20 de daño por impacto a tanques enemigos.
-- Se debe reflejar la animación de impacto tanto local como remotamente.
+- Se debe reflejar el impacto tanto local como remotamente.
 
 ---
 
@@ -118,22 +117,6 @@ El proyecto busca ofrecer una plataforma 100% basada en la web, accesible desde 
 - Las estadísticas deben almacenarse por usuario.
 - Se debe poder consultar desde un dashboard.
 - Se mostrarán como gráficas y números.
-
----
-
-## US-07: Chat en tiempo real durante la partida
-
-**Como** jugador activo en una partida,  
-**Quiero** poder enviar y recibir mensajes en un chat,  
-**Para que** pueda comunicarme y coordinar estrategias con mi equipo en tiempo real.
-
-**Criterios de Aceptación**
-
-- El chat debe mostrar los mensajes instantáneamente usando WebSockets.
-- Solo los jugadores de un mismo equipo pueden ver los mensajes entre sí.
-- El chat debe tener soporte para mensajes de texto y nombre del remitente.
-- El historial de chat solo se mantiene durante la duración de la partida.
-- El input de texto debe bloquearse si el jugador ha sido desconectado.
 
 ---
 
